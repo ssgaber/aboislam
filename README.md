@@ -29,8 +29,7 @@
 |---|---|
 | الموقع للهاتف والحاسوب | [ssgaber.github.io/diwanet-abu-islam-index](https://ssgaber.github.io/diwanet-abu-islam-index/) |
 | شاشة التلفزيون | [ssgaber.github.io/diwanet-abu-islam-index/tv.html](https://ssgaber.github.io/diwanet-abu-islam-index/tv.html) |
-| الرابط القصير (Netlify) |<img width="1251" height="589" alt="image" src="https://github.com/user-attachments/assets/46aa916d-3c97-469b-82d7-642da49949b4" />
-|
+| الرابط القصير (Netlify) | https://aboislam.netlify.app |
 
 <!-- عند ربط Netlify: ضع الرابط القصير مكان كلمة «قريبًا» في الجدول أعلاه -->
 
