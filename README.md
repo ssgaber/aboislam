@@ -9,7 +9,7 @@
 
 كتب وفيديوهات ومقالات أبو إسلام سامي سعد في مكان واحد، مجانًا
 
-**[📖 ادخل الديوانية](https://ssgaber.github.io/diwanet-abu-islam-index/)** · **[📺 نسخة التلفزيون](https://ssgaber.github.io/diwanet-abu-islam-index/tv.html)**
+**[📖 ادخل الديوانية](https://ssgaber.github.io/aboislam/)** · **[📺 نسخة التلفزيون](https://ssgaber.github.io/aboislam/tv.html)**
 
 </div>
 
@@ -27,15 +27,15 @@
 
 | النسخة | الرابط |
 |---|---|
-| الموقع للهاتف والحاسوب | [ssgaber.github.io/diwanet-abu-islam-index](https://ssgaber.github.io/diwanet-abu-islam-index/) |
-| شاشة التلفزيون | [ssgaber.github.io/diwanet-abu-islam-index/tv.html](https://ssgaber.github.io/diwanet-abu-islam-index/tv.html) |
+| الموقع للهاتف والحاسوب | [ssgaber.github.io/aboislam](https://ssgaber.github.io/aboislam/) |
+| شاشة التلفزيون | [ssgaber.github.io/aboislam/tv.html](https://ssgaber.github.io/aboislam/tv.html) |
 | الرابط القصير (Netlify) | https://aboislam.netlify.app |
 
 <!-- عند ربط Netlify: ضع الرابط القصير مكان كلمة «قريبًا» في الجدول أعلاه -->
 
 ## ثبّت التطبيق على هاتف أندرويد
 
-1. افتح [رابط الموقع](https://ssgaber.github.io/diwanet-abu-islam-index/) في متصفح **Chrome**.
+1. افتح [رابط الموقع](https://ssgaber.github.io/aboislam/) في متصفح **Chrome**.
 2. اضغط القائمة **⋮** ثم **«تثبيت التطبيق»** أو **«الإضافة إلى الشاشة الرئيسية»**.
 
 تظهر أيقونة الديوانية بين تطبيقاتك. تفتح الكتب والمقالات بعد ذلك دون إنترنت، أما الفيديوهات وملفات الكتب فتحتاج إلى اتصال.
